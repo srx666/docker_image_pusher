@@ -112,4 +112,5 @@
 # qdrant/qdrant:v1.16.3
 # foxiswho/rocketmq:4.8.0
 # iamverygood/rocketmq-console:4.7.1
-falcosecurity/falco:0.44.0
+# falcosecurity/falco:0.44.0
+liaosnet/gbase8s:v8.8_3633x42_csdk_x64
